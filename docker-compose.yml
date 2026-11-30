@@ -1,0 +1,7 @@
+services:
+  python-wiki:
+    build: .
+    container_name: python-wiki
+    ports:
+      - "8096:80"
+    restart: unless-stopped

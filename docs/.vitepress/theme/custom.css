@@ -1,0 +1,31 @@
+/* Python 로고의 파랑(#3776ab)·노랑(#ffd43b) 계열로 다른 위키와 구분합니다. */
+:root {
+  --vp-c-brand-1: #306998;
+  --vp-c-brand-2: #3776ab;
+  --vp-c-brand-3: #24537a;
+  --vp-c-brand-soft: rgba(55, 118, 171, 0.14);
+  --vp-c-tip-1: #306998;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #306998 30%, #e0a800);
+  --vp-font-family-base: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: #ffd43b;
+  --vp-c-brand-2: #f5c518;
+  --vp-c-brand-3: #e0b000;
+  --vp-c-brand-soft: rgba(255, 212, 59, 0.16);
+  --vp-home-hero-name-background: linear-gradient(120deg, #6ba4dc 30%, #ffd43b);
+}
+
+/* 한국어 본문 가독성: 줄간격을 조금 넓힙니다. */
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+/* 접기(정답) 블록을 눈에 띄게 */
+.vp-doc .details {
+  border-left: 4px solid var(--vp-c-brand-1);
+}
