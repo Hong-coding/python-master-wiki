@@ -2,7 +2,7 @@
 
 Python과 프로그래밍을 전혀 모르는 사람이 실무 수준(업무 자동화·데이터 분석·웹 API·테스트)까지 익히도록 만든 한국어 학습 위키입니다. [VitePress](https://vitepress.dev/)로 만들었고, 도식은 [Mermaid](https://mermaid.js.org/)로 그립니다.
 
-- 사이트: https://hong-coding.github.io/python-wiki/
+- 사이트: https://hong-coding.github.io/python-master-wiki/
 - 기준 버전: Python 3.13에서 모든 예제 실행 확인 (3.10 · 3.12 · 3.14 · 3.15 등 버전별 차이는 본문에 표시)
 
 ## 구성
@@ -35,10 +35,10 @@ npm run build             # 결과: docs/.vitepress/dist
 npm run preview           # 빌드 결과 미리 보기 (http://localhost:5186)
 ```
 
-하위 경로(예: GitHub Pages의 `/python-wiki/`)에 올릴 때는 `WIKI_BASE` 환경 변수로 base를 지정합니다.
+하위 경로(예: GitHub Pages의 `/python-master-wiki/`)에 올릴 때는 `WIKI_BASE` 환경 변수로 base를 지정합니다.
 
 ```bash
-WIKI_BASE=/python-wiki/ npm run build
+WIKI_BASE=/python-master-wiki/ npm run build
 ```
 
 ## Docker로 상시 띄우기

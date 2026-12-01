@@ -88,10 +88,10 @@ export default defineConfig({
     sidebarMenuLabel: '메뉴',
     returnToTopLabel: '맨 위로',
     editLink: {
-      pattern: 'https://github.com/Hong-coding/python-wiki/edit/main/docs/:path',
+      pattern: 'https://github.com/Hong-coding/python-master-wiki/edit/main/docs/:path',
       text: 'GitHub에서 이 페이지 고치기',
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/Hong-coding/python-wiki' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/Hong-coding/python-master-wiki' }],
     footer: { message: 'Python 3.13 기준으로 실행 확인 (3.14 · 3.15 새 기능은 본문에 버전 표시)', copyright: 'Python 마스터 위키' },
   },
 })
